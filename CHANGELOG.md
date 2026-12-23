@@ -18,11 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Removed ESLint, its configuration and editor recommendation, the TypeScript 6
   compatibility package, obsolete Markdown-it typings, and redundant direct Mocha
   dependencies. Strict compilation and integration tests remain the validation baseline.
+- Replaced Azure Pipelines with GitHub Actions for testing and publishing.
+  Releases use trusted publishing to both VS Code Marketplace and Open VSX.
 - Updated GitHub Actions and switched CI installs to `npm ci`.
-- Replaced the deprecated Azure Pipelines Node installer with `UseNode@1`,
-  retaining Node.js 22.
-- Pinned the Azure Pipelines Linux image to Ubuntu 26.04 to avoid automatic
-  Ubuntu major-version migrations.
 - Excluded compiled tests from extension packages.
 
 ## [1.0.0]

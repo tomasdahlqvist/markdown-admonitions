@@ -1,6 +1,6 @@
 # Markdown Admonitions
 
-[![Build Status](https://pokerhandboken.visualstudio.com/github-builder/_apis/build/status%2Ftomasdahlqvist.markdown-admonitions?branchName=main)](https://pokerhandboken.visualstudio.com/github-builder/_build/latest?definitionId=1&branchName=main)
+[![Build Status](https://github.com/tomasdahlqvist/markdown-admonitions/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/tomasdahlqvist/markdown-admonitions/actions/workflows/publish.yml)
 [![Marketplace](https://img.shields.io/visual-studio-marketplace/v/TomasDahlqvist.markdown-admonitions?label=Visual%20Studio%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=TomasDahlqvist.markdown-admonitions)
 [![Open VSX](https://img.shields.io/open-vsx/v/tomasdahlqvist/markdown-admonitions)](https://open-vsx.org/extension/tomasdahlqvist/markdown-admonitions)
 

@@ -19,6 +19,13 @@ npm test -- --label minimum
 npm test -- --label stable
 ```
 
+## Publishing
+
+GitHub Actions runs tests on Linux, macOS, and Windows for pushes and pull
+requests to `main`. Publishing uses trusted publishing, so no marketplace
+tokens are needed in GitHub Actions.
+
+
 ## Compatibility and dependency updates
 
 - `engines.vscode` in `package.json` is the installation minimum, not the version
